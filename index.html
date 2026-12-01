@@ -1,0 +1,676 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PROPHET11 | Official Artist Website</title>
+
+<meta name="description" content="PROPHET11 – Official Artist Website. Drum & Bass, Dark Jungle, Experimental Dubstep & Electronic Music.">
+
+<style>
+
+:root {
+    --red: #d00000;
+    --black: #050505;
+    --silver: #c5c5c5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: #050505;
+    color: #d0d0d0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(
+            ellipse at 50% 20%,
+            #350000 0%,
+            transparent 55%
+        ),
+        repeating-linear-gradient(
+            135deg,
+            #101010 0px,
+            #101010 2px,
+            #080808 2px,
+            #080808 6px
+        );
+}
+
+/* MASSIVE CHROME LETTERING */
+
+.chrome {
+    font-family: Impact, "Arial Black", sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #bdbdbd 18%,
+        #ffffff 32%,
+        #555555 48%,
+        #111111 50%,
+        #888888 56%,
+        #ffffff 72%,
+        #777777 88%,
+        #eeeeee 100%
+    );
+    background-size: 100% 160%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 0.6px #bcbcbc;
+    filter:
+        drop-shadow(0px 3px 0px #555)
+        drop-shadow(0px 6px 0px #222)
+        drop-shadow(0px 10px 12px #000);
+    animation: chromeLight 8s ease-in-out infinite;
+}
+
+@keyframes chromeLight {
+    0%, 100% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 0% 100%;
+    }
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 65px 15px 40px;
+    background: linear-gradient(
+        180deg,
+        #030303,
+        #141414,
+        #050505
+    );
+    border-bottom: 3px solid #a00000;
+    box-shadow: 0 0 25px #a0000040;
+}
+
+.logo {
+    font-size: clamp(55px, 13vw, 170px);
+    letter-spacing: 5px;
+    line-height: 1.15;
+}
+
+.subtitle {
+    margin-top: 25px;
+    font-size: clamp(11px, 1.5vw, 16px);
+    letter-spacing: 3px;
+    line-height: 2;
+    color: #bbbbbb;
+    text-transform: uppercase;
+}
+
+.official {
+    margin-top: 15px;
+    color: #ef3333;
+    font-size: 12px;
+    letter-spacing: 6px;
+}
+
+/* METALLIC NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 15px 10px;
+    background: #080808f5;
+    border-bottom: 2px solid #750000;
+}
+
+nav a {
+    display: inline-block;
+    padding: 13px 22px;
+    text-decoration: none;
+    color: #eeeeee;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    background: linear-gradient(
+        180deg,
+        #666666,
+        #292929 48%,
+        #101010 50%,
+        #333333
+    );
+    border: 1px solid #777777;
+    border-bottom: 3px solid #444444;
+    text-shadow: 0 2px 3px #000;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: #ffffff;
+    background: linear-gradient(
+        180deg,
+        #9c0000,
+        #350000
+    );
+    border-color: #ff2222;
+    box-shadow: 0 0 18px #ff000080;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #53000060,
+            transparent 65%
+        ),
+        linear-gradient(
+            180deg,
+            #00000030,
+            #000000c0
+        );
+    border-bottom: 1px solid #500000;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        180deg,
+        transparent 0px,
+        transparent 5px,
+        #ffffff05 6px,
+        transparent 7px
+    );
+}
+
+.hero h2 {
+    font-size: clamp(35px, 7vw, 85px);
+    letter-spacing: 4px;
+}
+
+.hero p {
+    margin: 30px auto;
+    max-width: 750px;
+    line-height: 1.9;
+    letter-spacing: 2px;
+    color: #bdbdbd;
+}
+
+.red-button {
+    display: inline-block;
+    padding: 16px 35px;
+    margin: 10px;
+    background: linear-gradient(
+        180deg,
+        #b00000,
+        #430000
+    );
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 900;
+    letter-spacing: 2px;
+    border: 1px solid #ff3333;
+    box-shadow: 0 0 20px #ff000030;
+    transition: 0.3s;
+}
+
+.red-button:hover {
+    background: #c00000;
+    box-shadow: 0 0 30px #ff000080;
+}
+
+/* CONTENT SECTIONS */
+
+main {
+    max-width: 1450px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section {
+    margin-bottom: 35px;
+    padding: 45px 25px;
+    background: linear-gradient(
+        145deg,
+        #191919,
+        #080808 60%
+    );
+    border: 1px solid #444444;
+    border-top: 2px solid #a00000;
+    box-shadow: 0 8px 25px #00000080;
+}
+
+.section h2 {
+    font-size: clamp(30px, 5vw, 55px);
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.section p {
+    line-height: 1.9;
+    color: #aaaaaa;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #e83232;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+/* MUSIC CARDS */
+
+.music-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.music-card {
+    padding: 35px 20px;
+    text-align: center;
+    background: linear-gradient(
+        145deg,
+        #292929,
+        #080808
+    );
+    border: 1px solid #555555;
+    border-bottom: 3px solid #800000;
+    transition: 0.3s;
+}
+
+.music-card:hover {
+    border-color: #c00000;
+    box-shadow: 0 0 25px #ff000020;
+    transform: translateY(-4px);
+}
+
+.music-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.music-card p {
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #030303;
+    border-top: 2px solid #a00000;
+}
+
+footer h2 {
+    font-size: 40px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #888888;
+    font-size: 12px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 45px 10px 30px;
+    }
+
+    .logo {
+        letter-spacing: 2px;
+    }
+
+    nav {
+        position: relative;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 11px 12px;
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .section {
+        padding: 30px 18px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    html {
+        scroll-padding-top: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header id="home">
+
+    <h1 class="logo chrome">PROPHET11</h1>
+
+    <p class="subtitle">
+        Drum & Bass &bull; Dark Jungle &bull;
+        Experimental Dubstep &bull; Electronic Music
+    </p>
+
+    <p class="official">
+        OFFICIAL ARTIST WEBSITE
+    </p>
+
+</header>
+
+<nav aria-label="Main navigation">
+
+    <a href="#home">HOME</a>
+    <a href="#music">MUSIC</a>
+    <a href="#videos">VIDEOS</a>
+    <a href="#live">LIVE</a>
+    <a href="#biography">BIOGRAPHY</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#merch">MERCH</a>
+    <a href="#contact">CONTACT</a>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="section-label">
+            WELCOME TO THE UNDERGROUND
+        </p>
+
+        <h2 class="chrome">
+            ENTER THE DARKNESS
+        </h2>
+
+        <p>
+            Heavy bass. Dark atmospheres.
+            Industrial soundscapes.
+            Experimental electronic music.
+            Beyond conventional boundaries.
+        </p>
+
+        <a href="#music" class="red-button">
+            EXPLORE MUSIC
+        </a>
+
+        <a href="#biography" class="red-button">
+            ABOUT PROPHET11
+        </a>
+
+    </div>
+
+</section>
+
+<main>
+
+    <section class="section" id="music">
+
+        <span class="section-label">
+            01 / SOUND
+        </span>
+
+        <h2 class="chrome">MUSIC</h2>
+
+        <p>
+            Explore the different musical dimensions
+            of PROPHET11.
+        </p>
+
+        <div class="music-grid">
+
+            <article class="music-card">
+                <h3 class="chrome">DRUM & BASS</h3>
+                <p>
+                    Heavy rhythms, powerful basslines
+                    and high-energy electronic sound.
+                </p>
+            </article>
+
+            <article class="music-card">
+                <h3 class="chrome">DARK JUNGLE</h3>
+                <p>
+                    Dark atmospheres, broken rhythms
+                    and underground frequencies.
+                </p>
+            </article>
+
+            <article class="music-card">
+                <h3 class="chrome">EXPERIMENTAL DUBSTEP</h3>
+                <p>
+                    Distorted bass, experimental structures
+                    and futuristic sound design.
+                </p>
+            </article>
+
+            <article class="music-card">
+                <h3 class="chrome">DARK ELECTRONICA</h3>
+                <p>
+                    Atmospheric bass music and
+                    cinematic electronic soundscapes.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="videos">
+
+        <span class="section-label">
+            02 / VISUALS
+        </span>
+
+        <h2 class="chrome">VIDEOS</h2>
+
+        <p>
+            Official music videos, visual experiments
+            and cinematic productions.
+        </p>
+
+        <br>
+
+        <p>COMING SOON</p>
+
+    </section>
+
+    <section class="section" id="live">
+
+        <span class="section-label">
+            03 / BROADCAST
+        </span>
+
+        <h2 class="chrome">LIVE</h2>
+
+        <p>
+            Future live streams, DJ mixes
+            and electronic music sessions.
+        </p>
+
+        <br>
+
+        <p>COMING SOON</p>
+
+    </section>
+
+    <section class="section" id="biography">
+
+        <span class="section-label">
+            04 / ARTIST
+        </span>
+
+        <h2 class="chrome">BIOGRAPHY</h2>
+
+        <p>
+            PROPHET11 is an electronic music project
+            exploring the darker and experimental
+            dimensions of sound.
+        </p>
+
+        <br>
+
+        <p>
+            Combining Drum & Bass, Dark Jungle,
+            Experimental Dubstep and atmospheric
+            electronic music, PROPHET11 creates
+            an immersive world of heavy bass,
+            cinematic textures and industrial energy.
+        </p>
+
+    </section>
+
+    <section class="section" id="gallery">
+
+        <span class="section-label">
+            05 / ARTWORK
+        </span>
+
+        <h2 class="chrome">GALLERY</h2>
+
+        <p>
+            Official artwork, single covers,
+            album covers and visual creations.
+        </p>
+
+        <br>
+
+        <p>COMING SOON</p>
+
+    </section>
+
+    <section class="section" id="merch">
+
+        <span class="section-label">
+            06 / COLLECTION
+        </span>
+
+        <h2 class="chrome">MERCHANDISE</h2>
+
+        <p>
+            Future official PROPHET11 merchandise
+            and exclusive designs.
+        </p>
+
+        <br>
+
+        <p>COMING SOON</p>
+
+    </section>
+
+    <section class="section" id="contact">
+
+        <span class="section-label">
+            07 / CONNECTION
+        </span>
+
+        <h2 class="chrome">CONTACT</h2>
+
+        <p>
+            Music collaborations, promotional inquiries,
+            bookings and official social media channels.
+        </p>
+
+        <br>
+
+        <p>CONTACT DETAILS COMING SOON</p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <h2 class="chrome">PROPHET11</h2>
+
+    <p>
+        OFFICIAL ARTIST WEBSITE
+    </p>
+
+    <p>
+        UNDERGROUND ELECTRONIC MUSIC
+    </p>
+
+    <br>
+
+    <p>
+        &copy; 2026 PROPHET11.
+        ALL RIGHTS RESERVED.
+    </p>
+
+</footer>
+
+</body>
+</html>
