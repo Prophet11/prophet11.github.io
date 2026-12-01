@@ -436,6 +436,15 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
 @keyframes steelGlow{0%,100%{filter:brightness(1);}50%{filter:brightness(1.13) drop-shadow(0 0 7px #b00000);}}
 @media(max-width:700px){.art-ready nav a.artwork{width:22%;}.hero{padding:30px 12px;min-height:0;}.hero p{letter-spacing:1px;}}
 @media(prefers-reduced-motion:reduce){.art-ready .hero h2.artwork{animation:none;}}
+/* V3.1 full battle worn identity */
+body{font-family:Rajdhani,"Segoe UI",sans-serif;font-size:18px;font-weight:500;}
+.subtitle,.official,.section-label{font-family:Rajdhani,"Segoe UI",sans-serif;font-weight:600;}
+.section,.music-card{background:radial-gradient(ellipse at top,#30161655,transparent 65%),linear-gradient(145deg,#191919,#080808);border-color:#5b4a47;border-top:1px solid #a00000;}
+.headings-ready .battle-heading{position:relative;width:min(100%,var(--width));aspect-ratio:var(--ratio);background:url('battle-headings.webp') no-repeat;background-size:var(--size);background-position:var(--pos);filter:none;animation:steelGlow 8s ease-in-out infinite;}
+.headings-ready .battle-heading span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.headings-ready .music-card .battle-heading{margin:0 auto 15px;width:min(100%,var(--width));}
+footer .brand-logo{width:min(100%,360px);}
+@media(prefers-reduced-motion:reduce){.headings-ready .battle-heading{animation:none;}}
 </style>
 </head>
 
@@ -506,7 +515,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             01 / SOUND
         </span>
 
-        <h2 class="chrome">MUSIC</h2>
+        <h2 class="chrome battle-heading" style="--ratio:570/127;--size:220.00000000000003% 987.4015748031496%;--pos:49.707602339181285% 0%;--width:285px"><span>MUSIC</span></h2>
 
         <p>
             Explore the different musical dimensions
@@ -516,7 +525,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
         <div class="music-grid">
 
             <article class="music-card">
-                <h3 class="chrome">DRUM & BASS</h3>
+                <h3 class="chrome battle-heading" style="--ratio:840/102;--size:149.28571428571428% 1229.4117647058824%;--pos:50.72463768115942% 66.14583333333334%;--width:420px"><span>DRUM & BASS</span></h3>
                 <p>
                     Heavy rhythms, powerful basslines
                     and high-energy electronic sound.
@@ -524,7 +533,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             </article>
 
             <article class="music-card">
-                <h3 class="chrome">DARK JUNGLE</h3>
+                <h3 class="chrome battle-heading" style="--ratio:870/112;--size:144.13793103448276% 1119.642857142857%;--pos:50.78125% 75.65674255691769%;--width:435px"><span>DARK JUNGLE</span></h3>
                 <p>
                     Dark atmospheres, broken rhythms
                     and underground frequencies.
@@ -532,7 +541,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             </article>
 
             <article class="music-card">
-                <h3 class="chrome">EXPERIMENTAL DUBSTEP</h3>
+                <h3 class="chrome battle-heading" style="--ratio:1070/116;--size:117.19626168224299% 1081.0344827586207%;--pos:48.91304347826087% 85.76449912126537%;--width:535px"><span>EXPERIMENTAL DUBSTEP</span></h3>
                 <p>
                     Distorted bass, experimental structures
                     and futuristic sound design.
@@ -540,7 +549,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             </article>
 
             <article class="music-card">
-                <h3 class="chrome">DARK ELECTRONICA</h3>
+                <h3 class="chrome battle-heading" style="--ratio:1070/135;--size:117.19626168224299% 928.8888888888889%;--pos:48.91304347826087% 97.58713136729223%;--width:535px"><span>DARK ELECTRONICA</span></h3>
                 <p>
                     Atmospheric bass music and
                     cinematic electronic soundscapes.
@@ -557,7 +566,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             02 / VISUALS
         </span>
 
-        <h2 class="chrome">VIDEOS</h2>
+        <h2 class="chrome battle-heading" style="--ratio:610/116;--size:205.5737704918033% 1081.0344827586207%;--pos:49.68944099378882% 11.159929701230228%;--width:305px"><span>VIDEOS</span></h2>
 
         <p>
             Official music videos, visual experiments
@@ -576,7 +585,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             03 / BROADCAST
         </span>
 
-        <h2 class="chrome">LIVE</h2>
+        <h2 class="chrome battle-heading" style="--ratio:410/108;--size:305.8536585365854% 1161.111111111111%;--pos:49.763033175355446% 21.20418848167539%;--width:205px"><span>LIVE</span></h2>
 
         <p>
             Future live streams, DJ mixes
@@ -595,7 +604,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             04 / ARTIST
         </span>
 
-        <h2 class="chrome">BIOGRAPHY</h2>
+        <h2 class="chrome battle-heading" style="--ratio:740/106;--size:169.45945945945945% 1183.0188679245284%;--pos:50.583657587548636% 30.57491289198606%;--width:370px"><span>BIOGRAPHY</span></h2>
 
         <p>
             PROPHET11 is an electronic music project
@@ -621,7 +630,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             05 / ARTWORK
         </span>
 
-        <h2 class="chrome">GALLERY</h2>
+        <h2 class="chrome battle-heading" style="--ratio:625/103;--size:200.64000000000001% 1217.47572815534%;--pos:50.87440381558028% 39.70460469157255%;--width:312.5px"><span>GALLERY</span></h2>
 
         <p>
             Official artwork, single covers,
@@ -640,7 +649,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             06 / COLLECTION
         </span>
 
-        <h2 class="chrome">MERCHANDISE</h2>
+        <h2 class="chrome battle-heading" style="--ratio:840/103;--size:149.28571428571428% 1217.47572815534%;--pos:50.72463768115942% 48.65334491746307%;--width:420px"><span>MERCHANDISE</span></h2>
 
         <p>
             Future official PROPHET11 merchandise
@@ -659,7 +668,7 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
             07 / CONNECTION
         </span>
 
-        <h2 class="chrome">CONTACT</h2>
+        <h2 class="chrome battle-heading" style="--ratio:620/99;--size:202.25806451612902% 1266.6666666666665%;--pos:49.684542586750794% 57.4025974025974%;--width:310px"><span>CONTACT</span></h2>
 
         <p>
             Music collaborations, promotional inquiries,
@@ -696,5 +705,6 @@ nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
 </footer>
 
 <script>const artwork=new Image();artwork.onload=()=>document.documentElement.classList.add('art-ready');artwork.src='battle-worn.webp';</script>
+<script>const headings=new Image();headings.onload=()=>document.documentElement.classList.add('headings-ready');headings.src='battle-headings.webp';</script>
 </body>
 </html>
