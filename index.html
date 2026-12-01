@@ -469,6 +469,20 @@ nav a {font-size:12px;letter-spacing:1px;}
 .section p,.hero p,footer p {font-family:"Rajdhani","Segoe UI",sans-serif;font-weight:500;color:#d0d5da;}
 .music-card p {font-size:16px;}
 @media(max-width:700px){nav a{font-size:10px;}.chrome{letter-spacing:1px;}}
+
+/* V2.4: mirror polished chrome */
+:root{--mirror:linear-gradient(180deg,#ffffff 0%,#dce8f1 12%,#8295a5 26%,#f8fdff 39%,#ffffff 44%,#263440 46%,#101820 50%,#526777 63%,#aab9c5 80%,#eef5fa 94%,#87949f 100%);}
+body{font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;}
+.chrome,nav a,.red-button {font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1px;}
+.chrome {background:var(--mirror);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.65px #b9c8d4;filter:drop-shadow(0 1px 0 #f3f8fc) drop-shadow(1px 2px 0 #536571) drop-shadow(2px 4px 0 #202b34) drop-shadow(3px 6px 3px #000);animation:none;}
+nav a,.red-button {position:relative;font-size:13px;color:#e5eef5;text-shadow:0 1px #fff,0 2px 2px #000;background:linear-gradient(180deg,#46525d,#151b21 48%,#080b0f 49%,#303a43);border:1px solid #8797a4;border-bottom:2px solid #800000;}
+nav a span,.red-button span{display:inline-block;background:var(--mirror);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 1px 0 #000);-webkit-text-stroke:.25px #c6d4df;}
+nav a:hover span,.red-button:hover span,nav a:focus-visible span{color:white;background:none;-webkit-text-stroke:0;}
+.hero h2{font-size:clamp(25px,5vw,72px);}
+.music-card h3{font-weight:600;-webkit-text-stroke:.3px #b9c8d4;filter:drop-shadow(0 2px 1px #000);}
+.subtitle,.official,.section-label{font-family:Arial,Helvetica,sans-serif;}
+.section p,.hero p,footer p{font-family:Arial,Helvetica,sans-serif;font-weight:400;}
+@media(max-width:700px){nav a{font-size:11px;}}
 </style>
 </head>
 
@@ -491,14 +505,14 @@ nav a {font-size:12px;letter-spacing:1px;}
 
 <nav aria-label="Main navigation">
 
-    <a href="#home">HOME</a>
-    <a href="#music">MUSIC</a>
-    <a href="#videos">VIDEOS</a>
-    <a href="#live">LIVE</a>
-    <a href="#biography">BIOGRAPHY</a>
-    <a href="#gallery">GALLERY</a>
-    <a href="#merch">MERCH</a>
-    <a href="#contact">CONTACT</a>
+    <a href="#home"><span>HOME</span></a>
+    <a href="#music"><span>MUSIC</span></a>
+    <a href="#videos"><span>VIDEOS</span></a>
+    <a href="#live"><span>LIVE</span></a>
+    <a href="#biography"><span>BIOGRAPHY</span></a>
+    <a href="#gallery"><span>GALLERY</span></a>
+    <a href="#merch"><span>MERCH</span></a>
+    <a href="#contact"><span>CONTACT</span></a>
 
 </nav>
 
@@ -521,13 +535,13 @@ nav a {font-size:12px;letter-spacing:1px;}
             Beyond conventional boundaries.
         </p>
 
-        <a href="#music" class="red-button">
+        <a href="#music" class="red-button"><span>
             EXPLORE MUSIC
-        </a>
+        </span></a>
 
-        <a href="#biography" class="red-button">
+        <a href="#biography" class="red-button"><span>
             ABOUT PROPHET11
-        </a>
+        </span></a>
 
     </div>
 
