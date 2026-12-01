@@ -435,6 +435,25 @@ nav a,.red-button {
 }
 nav a:hover,.red-button:hover {background:linear-gradient(180deg,#802525,#16080a 48%,#420a0a 52%,#190303);border-color:#ff4848;}
 footer .brand-logo {width:min(100%,360px);}
+
+/* V2.2: refined industrial typography */
+body {font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;font-weight:400;}
+.chrome {
+ font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;
+ font-weight:600; font-stretch:condensed; letter-spacing:2px;
+ background:linear-gradient(180deg,#f6fbff 0%,#a7b5c2 22%,#e9f4fc 42%,#596773 49%,#26323c 54%,#9baab6 76%,#e4edf4 100%);
+ background-clip:text;-webkit-background-clip:text;color:transparent;
+ -webkit-text-stroke:.35px #aab9c5;
+ filter:drop-shadow(0 1px 0 #e1e9ef) drop-shadow(1px 2px 0 #3b4650) drop-shadow(2px 3px 1px #080b10) drop-shadow(0 0 5px #6b0000);
+}
+.hero h2 {font-size:clamp(28px,5.5vw,76px);letter-spacing:3px;}
+.section h2 {font-size:clamp(26px,4vw,48px);font-weight:600;}
+.music-card h3 {font-size:clamp(18px,2vw,24px);font-weight:500;letter-spacing:1px;}
+nav a,.red-button {font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;font-weight:500;letter-spacing:1.5px;text-shadow:0 1px 2px #000;color:#e3eaf0;}
+nav a {font-size:14px;}
+.subtitle,.official,.section-label {font-weight:400;}
+.section p,.hero p,footer p {font-weight:400;color:#c1c8ce;}
+@media(max-width:700px){nav a{font-size:11px;letter-spacing:.7px;}.hero h2{letter-spacing:1px;}}
 </style>
 </head>
 
