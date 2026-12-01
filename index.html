@@ -416,88 +416,26 @@ footer p {
 header { padding:30px 15px 25px; }
 @media (max-width:700px) { header { padding:20px 10px; } }
 
-/* V2.1: consistent polished steel typography */
-.chrome {
- font-family: Impact, "Arial Black", sans-serif;
- font-weight:900;
- background:linear-gradient(180deg,#f9fdff 0%,#a7bac8 12%,#52616e 28%,#e8f4ff 43%,#fff 47%,#25313d 50%,#080d13 59%,#526778 73%,#dcebf5 89%,#82919d 100%);
- background-size:100% 100%;
- background-clip:text;-webkit-background-clip:text;color:transparent;
- -webkit-text-stroke:0.7px #b6c8d6;
- filter:drop-shadow(1px 1px 0 #fff) drop-shadow(2px 3px 0 #52616e) drop-shadow(3px 5px 0 #161c23) drop-shadow(4px 7px 2px #000) drop-shadow(0 0 7px #850000);
- animation:none;
-}
-nav a,.red-button {
- font-family:Impact,"Arial Black",sans-serif;font-weight:900;letter-spacing:1.6px;
- color:#e4edf4;text-shadow:0 1px #fff,0 2px 1px #10151b,0 3px 3px #000;
- background:linear-gradient(180deg,#697784 0%,#222c35 13%,#0b1016 48%,#343f49 51%,#151b22 85%,#49535e 100%);
- border:1px solid #9aabb8;border-bottom:3px solid #550000;
- box-shadow:inset 0 1px 1px #e1edf8,inset 0 -2px 3px #000,0 3px 7px #000;
-}
-nav a:hover,.red-button:hover {background:linear-gradient(180deg,#802525,#16080a 48%,#420a0a 52%,#190303);border-color:#ff4848;}
-footer .brand-logo {width:min(100%,360px);}
-
-/* V2.2: refined industrial typography */
-body {font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;font-weight:400;}
-.chrome {
- font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;
- font-weight:600; font-stretch:condensed; letter-spacing:2px;
- background:linear-gradient(180deg,#f6fbff 0%,#a7b5c2 22%,#e9f4fc 42%,#596773 49%,#26323c 54%,#9baab6 76%,#e4edf4 100%);
- background-clip:text;-webkit-background-clip:text;color:transparent;
- -webkit-text-stroke:.35px #aab9c5;
- filter:drop-shadow(0 1px 0 #e1e9ef) drop-shadow(1px 2px 0 #3b4650) drop-shadow(2px 3px 1px #080b10) drop-shadow(0 0 5px #6b0000);
-}
-.hero h2 {font-size:clamp(28px,5.5vw,76px);letter-spacing:3px;}
-.section h2 {font-size:clamp(26px,4vw,48px);font-weight:600;}
-.music-card h3 {font-size:clamp(18px,2vw,24px);font-weight:500;letter-spacing:1px;}
-nav a,.red-button {font-family:"Bahnschrift","Segoe UI",Arial,sans-serif;font-weight:500;letter-spacing:1.5px;text-shadow:0 1px 2px #000;color:#e3eaf0;}
-nav a {font-size:14px;}
-.subtitle,.official,.section-label {font-weight:400;}
-.section p,.hero p,footer p {font-weight:400;color:#c1c8ce;}
-@media(max-width:700px){nav a{font-size:11px;letter-spacing:.7px;}.hero h2{letter-spacing:1px;}}
-
-/* V2.3: angular sci-fi polished metal */
-body {font-family:"Rajdhani","Segoe UI",sans-serif;font-size:18px;font-weight:500;}
-.chrome {font-family:"Orbitron",sans-serif;font-weight:600;letter-spacing:2px;background:linear-gradient(180deg,#f9fcff 0%,#d1d9df 30%,#77828c 49%,#b4c1cc 51%,#f0f5fa 75%,#9aa7b2 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.25px #d2dbe3;filter:drop-shadow(0 2px 0 #343b42) drop-shadow(0 3px 3px #000);animation:none;}
-.hero h2 {font-size:clamp(24px,4.7vw,68px);}
-.section h2 {font-weight:500;}
-.music-card h3 {font-weight:500;font-size:clamp(16px,1.7vw,22px);}
-nav a,.red-button,.subtitle,.official,.section-label {font-family:"Orbitron",sans-serif;font-weight:400;}
-nav a {font-size:12px;letter-spacing:1px;}
-.red-button {font-size:13px;}
-.subtitle {font-size:clamp(10px,1.15vw,14px);}
-.section p,.hero p,footer p {font-family:"Rajdhani","Segoe UI",sans-serif;font-weight:500;color:#d0d5da;}
-.music-card p {font-size:16px;}
-@media(max-width:700px){nav a{font-size:10px;}.chrome{letter-spacing:1px;}}
-
-/* V2.4: mirror polished chrome */
-:root{--mirror:linear-gradient(180deg,#ffffff 0%,#dce8f1 12%,#8295a5 26%,#f8fdff 39%,#ffffff 44%,#263440 46%,#101820 50%,#526777 63%,#aab9c5 80%,#eef5fa 94%,#87949f 100%);}
-body{font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:16px;}
-.chrome,nav a,.red-button {font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1px;}
-.chrome {background:var(--mirror);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.65px #b9c8d4;filter:drop-shadow(0 1px 0 #f3f8fc) drop-shadow(1px 2px 0 #536571) drop-shadow(2px 4px 0 #202b34) drop-shadow(3px 6px 3px #000);animation:none;}
-nav a,.red-button {position:relative;font-size:13px;color:#e5eef5;text-shadow:0 1px #fff,0 2px 2px #000;background:linear-gradient(180deg,#46525d,#151b21 48%,#080b0f 49%,#303a43);border:1px solid #8797a4;border-bottom:2px solid #800000;}
-nav a span,.red-button span{display:inline-block;background:var(--mirror);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 1px 0 #000);-webkit-text-stroke:.25px #c6d4df;}
-nav a:hover span,.red-button:hover span,nav a:focus-visible span{color:white;background:none;-webkit-text-stroke:0;}
-.hero h2{font-size:clamp(25px,5vw,72px);}
-.music-card h3{font-weight:600;-webkit-text-stroke:.3px #b9c8d4;filter:drop-shadow(0 2px 1px #000);}
-.subtitle,.official,.section-label{font-family:Arial,Helvetica,sans-serif;}
-.section p,.hero p,footer p{font-family:Arial,Helvetica,sans-serif;font-weight:400;}
-@media(max-width:700px){nav a{font-size:11px;}}
-
-/* V2.6: polished cinematic chrome */
-.chrome {font-family:"Orbitron",Arial,sans-serif;font-weight:700;letter-spacing:1.5px;background-image:linear-gradient(115deg,transparent 38%,#ffffffa0 49%,transparent 60%),linear-gradient(180deg,#f8fcff 0%,#dce7ef 13%,#9baab8 29%,#ffffff 40%,#dce6ee 44%,#34424e 47%,#18232d 53%,#758795 68%,#d5e0e9 88%,#f5f9fc 95%,#8998a5 100%);background-size:300% 100%,100% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.45px #c5d2dc;filter:drop-shadow(0 1px 0 #f2f7fa) drop-shadow(0 2px 0 #536471) drop-shadow(1px 4px 0 #1c252d) drop-shadow(2px 5px 3px #000);animation:chromeSweep 9s linear infinite;}
-.hero h2{font-weight:700;animation:chromeSweep 9s linear infinite;transform:none;}
-.music-card h3{font-weight:500;letter-spacing:.5px;filter:drop-shadow(0 2px 1px #000);}
-@keyframes chromeSweep{0%,15%{background-position:100% 0,0 0;}75%,100%{background-position:0% 0,0 0;}}
-@media(prefers-reduced-motion:reduce){.chrome,.hero h2{animation:none!important;}}
-
-/* V2.7: riveted steel plate lettering */
-.chrome{font-family:"Arial Black",Arial,sans-serif;font-weight:900;letter-spacing:1px;background-image:linear-gradient(115deg,transparent 40%,#ffffff44 49%,transparent 58%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%2248%22%20viewBox%3D%220%200%20100%2048%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x2%3D%220.2%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23e6edf2%22%2F%3E%3Cstop%20offset%3D%22.24%22%20stop-color%3D%22%2387939e%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23c5cdd3%22%2F%3E%3Cstop%20offset%3D%22.51%22%20stop-color%3D%22%23414b54%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239ba6af%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.3%22%20cy%3D%22.25%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23aab4bc%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23434b52%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101418%22%2F%3E%3C%2FradialGradient%3E%3Cpattern%20id%3D%22p%22%20width%3D%2250%22%20height%3D%2224%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Crect%20width%3D%2250%22%20height%3D%2224%22%20fill%3D%22%2314191e%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2248%22%20height%3D%2222%22%20rx%3D%221%22%20fill%3D%22url(%23m)%22%20stroke%3D%22%23d4dce2%22%20stroke-width%3D%22.6%22%2F%3E%3Cpath%20d%3D%22M2%2022H48V2%22%20fill%3D%22none%22%20stroke%3D%22%23333d45%22%2F%3E%3Cg%20fill%3D%22url(%23r)%22%20stroke%3D%22%23222a30%22%20stroke-width%3D%22.5%22%3E%3Ccircle%20cx%3D%225%22%20cy%3D%225%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%225%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%225%22%20cy%3D%2219%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2219%22%20r%3D%222.5%22%2F%3E%3C%2Fg%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22100%22%20height%3D%2248%22%20fill%3D%22url(%23p)%22%2F%3E%3C%2Fsvg%3E");background-size:300% 100%,100px 48px;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.6px #b9c5cf;filter:drop-shadow(0 1px 0 #e0e5e9) drop-shadow(1px 3px 0 #505a63) drop-shadow(2px 5px 0 #151a1f) drop-shadow(3px 7px 3px #000);animation:chromeSweep 9s linear infinite;}
-.hero h2{font-weight:900;animation:chromeSweep 9s linear infinite;}
-.section h2{font-weight:900;background-size:300% 100%,72px 36px;}
-.music-card h3{font-weight:700;background-size:300% 100%,48px 24px;-webkit-text-stroke:.3px #aab8c3;}
-nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22100%22%20height%3D%2248%22%20viewBox%3D%220%200%20100%2048%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22m%22%20x2%3D%220.2%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23e6edf2%22%2F%3E%3Cstop%20offset%3D%22.24%22%20stop-color%3D%22%2387939e%22%2F%3E%3Cstop%20offset%3D%22.48%22%20stop-color%3D%22%23c5cdd3%22%2F%3E%3Cstop%20offset%3D%22.51%22%20stop-color%3D%22%23414b54%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239ba6af%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%22.3%22%20cy%3D%22.25%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%23aab4bc%22%2F%3E%3Cstop%20offset%3D%22.75%22%20stop-color%3D%22%23434b52%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23101418%22%2F%3E%3C%2FradialGradient%3E%3Cpattern%20id%3D%22p%22%20width%3D%2250%22%20height%3D%2224%22%20patternUnits%3D%22userSpaceOnUse%22%3E%3Crect%20width%3D%2250%22%20height%3D%2224%22%20fill%3D%22%2314191e%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2248%22%20height%3D%2222%22%20rx%3D%221%22%20fill%3D%22url(%23m)%22%20stroke%3D%22%23d4dce2%22%20stroke-width%3D%22.6%22%2F%3E%3Cpath%20d%3D%22M2%2022H48V2%22%20fill%3D%22none%22%20stroke%3D%22%23333d45%22%2F%3E%3Cg%20fill%3D%22url(%23r)%22%20stroke%3D%22%23222a30%22%20stroke-width%3D%22.5%22%3E%3Ccircle%20cx%3D%225%22%20cy%3D%225%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%225%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%225%22%20cy%3D%2219%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2219%22%20r%3D%222.5%22%2F%3E%3C%2Fg%3E%3C%2Fpattern%3E%3C%2Fdefs%3E%3Crect%20width%3D%22100%22%20height%3D%2248%22%20fill%3D%22url(%23p)%22%2F%3E%3C%2Fsvg%3E");background-size:50px 24px;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-stroke:.25px #e1e8ed;}
-@media(prefers-reduced-motion:reduce){.chrome,.hero h2{animation:none!important;}}
+/* V3.0 Battle Worn: original artwork sprite, accessible text fallback */
+body{font-family:Arial,Helvetica,sans-serif;}
+header{padding:10px 15px 25px;background:#090909;}
+.brand-logo{width:min(100%,1200px);}
+.hero{padding:40px 15px;min-height:400px;}
+.hero-content{width:min(100%,1300px);}
+.hero p{max-width:1100px;}
+.chrome{font-family:Impact,"Arial Black",sans-serif;font-weight:700;color:#dce0e2;background:none;-webkit-text-stroke:0;filter:drop-shadow(0 2px 0 #555) drop-shadow(0 4px 2px #000);animation:none;}
+nav a,.red-button{font-family:Impact,"Arial Black",sans-serif;font-weight:500;color:#eee;background:linear-gradient(#49413e,#191615);border:1px solid #8a7770;border-bottom:2px solid #e00000;box-shadow:0 3px 9px #a0000060;letter-spacing:1px;}
+nav a span,.red-button span{background:none;color:#eee;-webkit-text-stroke:0;}
+.art-ready .artwork{display:block;position:relative;overflow:hidden;background-image:url('battle-worn.webp');background-repeat:no-repeat;aspect-ratio:var(--ratio);background-size:var(--size);background-position:var(--pos);padding:0;border:0;box-shadow:none;filter:none;}
+.art-ready .artwork>span,.art-ready .artwork>.brand-logo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.art-ready header .artwork{width:min(100%,1200px);margin:auto;}
+.art-ready .hero h2.artwork{width:min(100%,1200px);margin:auto;animation:steelGlow 6s ease-in-out infinite;}
+.art-ready nav a.artwork{width:clamp(90px,11vw,155px);flex-shrink:0;}
+.art-ready .red-button.artwork{display:inline-block;width:min(42%,350px);vertical-align:middle;}
+.art-ready a.artwork:hover,.art-ready a.artwork:focus-visible{filter:brightness(1.25) drop-shadow(0 0 8px #f00);outline:1px solid #f55;}
+@keyframes steelGlow{0%,100%{filter:brightness(1);}50%{filter:brightness(1.13) drop-shadow(0 0 7px #b00000);}}
+@media(max-width:700px){.art-ready nav a.artwork{width:22%;}.hero{padding:30px 12px;min-height:0;}.hero p{letter-spacing:1px;}}
+@media(prefers-reduced-motion:reduce){.art-ready .hero h2.artwork{animation:none;}}
 </style>
 </head>
 
@@ -505,7 +443,7 @@ nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xm
 
 <header id="home">
 
-    <h1 class="logo"><img class="brand-logo" src="prophet11-logo.png" alt="PROPHET11" fetchpriority="high"></h1>
+    <h1 class="logo artwork" style="--ratio:1230/282;--size:132.03252032520325% 343.26241134751774%;--pos:48.223350253807105% 0%"><img class="brand-logo" src="prophet11-logo.png" alt="PROPHET11" fetchpriority="high"></h1>
 
     <p class="subtitle">
         Drum & Bass &bull; Dark Jungle &bull;
@@ -520,14 +458,14 @@ nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xm
 
 <nav aria-label="Main navigation">
 
-    <a href="#home"><span>HOME</span></a>
-    <a href="#music"><span>MUSIC</span></a>
-    <a href="#videos"><span>VIDEOS</span></a>
-    <a href="#live"><span>LIVE</span></a>
-    <a href="#biography"><span>BIOGRAPHY</span></a>
-    <a href="#gallery"><span>GALLERY</span></a>
-    <a href="#merch"><span>MERCH</span></a>
-    <a href="#contact"><span>CONTACT</span></a>
+    <a href="#home" class="artwork" style="--ratio:171/72;--size:949.7076023391812% 1344.4444444444446%;--pos:9.635237439779766% 41.964285714285715%"><span>HOME</span></a>
+    <a href="#music" class="artwork" style="--ratio:163/72;--size:996.3190184049079% 1344.4444444444446%;--pos:21.90280629705681% 41.964285714285715%"><span>MUSIC</span></a>
+    <a href="#videos" class="artwork" style="--ratio:155/72;--size:1047.741935483871% 1344.4444444444446%;--pos:33.151803948264124% 41.964285714285715%"><span>VIDEOS</span></a>
+    <a href="#live" class="artwork" style="--ratio:147/72;--size:1104.7619047619048% 1344.4444444444446%;--pos:44.27894380501016% 41.964285714285715%"><span>LIVE</span></a>
+    <a href="#biography" class="artwork" style="--ratio:187/72;--size:868.4491978609625% 1344.4444444444446%;--pos:56.158663883089766% 41.964285714285715%"><span>BIOGRAPHY</span></a>
+    <a href="#gallery" class="artwork" style="--ratio:140/72;--size:1160% 1344.4444444444446%;--pos:67.38544474393531% 41.964285714285715%"><span>GALLERY</span></a>
+    <a href="#merch" class="artwork" style="--ratio:183/72;--size:887.4316939890709% 1344.4444444444446%;--pos:79.38931297709924% 41.964285714285715%"><span>MERCH</span></a>
+    <a href="#contact" class="artwork" style="--ratio:163/72;--size:996.3190184049079% 1344.4444444444446%;--pos:91.51266255989049% 41.964285714285715%"><span>CONTACT</span></a>
 
 </nav>
 
@@ -539,9 +477,7 @@ nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xm
             WELCOME TO THE UNDERGROUND
         </p>
 
-        <h2 class="chrome">
-            ENTER THE DARKNESS
-        </h2>
+        <h2 class="chrome artwork" style="--ratio:1300/174;--size:124.92307692307692% 556.3218390804598%;--pos:58.64197530864198% 68.63979848866498%"><span>ENTER THE DARKNESS</span></h2>
 
         <p>
             Heavy bass. Dark atmospheres.
@@ -550,11 +486,11 @@ nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xm
             Beyond conventional boundaries.
         </p>
 
-        <a href="#music" class="red-button"><span>
+        <a href="#music" class="red-button artwork" style="--ratio:365/104;--size:444.9315068493151% 930.7692307692308%;--pos:33.756949960285944% 95.48611111111111%"><span>
             EXPLORE MUSIC
         </span></a>
 
-        <a href="#biography" class="red-button"><span>
+        <a href="#biography" class="red-button artwork" style="--ratio:370/104;--size:438.91891891891885% 930.7692307692308%;--pos:66.18819776714514% 95.48611111111111%"><span>
             ABOUT PROPHET11
         </span></a>
 
@@ -759,5 +695,6 @@ nav a span,.red-button span{background-image:url("data:image/svg+xml,%3Csvg%20xm
 
 </footer>
 
+<script>const artwork=new Image();artwork.onload=()=>document.documentElement.classList.add('art-ready');artwork.src='battle-worn.webp';</script>
 </body>
 </html>
