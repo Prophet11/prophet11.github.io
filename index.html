@@ -414,6 +414,27 @@ footer p {
 .brand-logo { display:block; width:min(100%, 1200px); height:auto; margin:0 auto; filter:drop-shadow(0 8px 18px #000); }
 header { padding:30px 15px 25px; }
 @media (max-width:700px) { header { padding:20px 10px; } }
+
+/* V2.1: consistent polished steel typography */
+.chrome {
+ font-family: Impact, "Arial Black", sans-serif;
+ font-weight:900;
+ background:linear-gradient(180deg,#f9fdff 0%,#a7bac8 12%,#52616e 28%,#e8f4ff 43%,#fff 47%,#25313d 50%,#080d13 59%,#526778 73%,#dcebf5 89%,#82919d 100%);
+ background-size:100% 100%;
+ background-clip:text;-webkit-background-clip:text;color:transparent;
+ -webkit-text-stroke:0.7px #b6c8d6;
+ filter:drop-shadow(1px 1px 0 #fff) drop-shadow(2px 3px 0 #52616e) drop-shadow(3px 5px 0 #161c23) drop-shadow(4px 7px 2px #000) drop-shadow(0 0 7px #850000);
+ animation:none;
+}
+nav a,.red-button {
+ font-family:Impact,"Arial Black",sans-serif;font-weight:900;letter-spacing:1.6px;
+ color:#e4edf4;text-shadow:0 1px #fff,0 2px 1px #10151b,0 3px 3px #000;
+ background:linear-gradient(180deg,#697784 0%,#222c35 13%,#0b1016 48%,#343f49 51%,#151b22 85%,#49535e 100%);
+ border:1px solid #9aabb8;border-bottom:3px solid #550000;
+ box-shadow:inset 0 1px 1px #e1edf8,inset 0 -2px 3px #000,0 3px 7px #000;
+}
+nav a:hover,.red-button:hover {background:linear-gradient(180deg,#802525,#16080a 48%,#420a0a 52%,#190303);border-color:#ff4848;}
+footer .brand-logo {width:min(100%,360px);}
 </style>
 </head>
 
@@ -656,7 +677,7 @@ header { padding:30px 15px 25px; }
 
 <footer>
 
-    <h2 class="chrome">PROPHET11</h2>
+    <h2><img class="brand-logo" src="prophet11-logo.png" alt="PROPHET11" loading="lazy"></h2>
 
     <p>
         OFFICIAL ARTIST WEBSITE
