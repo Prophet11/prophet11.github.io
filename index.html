@@ -468,6 +468,10 @@ nav{background:#080808bb;}
 footer{background:#030303b8;}
 @media(max-width:700px){.hero{min-height:0;}}
 @media(prefers-reduced-motion:reduce){body::after{animation:none;}}
+
+/* V4.2 standalone transparent logo, activated only after image loads */
+.transparent-logo-ready header .logo.artwork{background:none;aspect-ratio:auto;overflow:visible;width:min(100%,1200px);}
+.transparent-logo-ready header .logo.artwork>.brand-logo{position:static;width:100%;height:auto;clip-path:none;overflow:visible;filter:drop-shadow(0 5px 12px #0008);}
 </style>
 </head>
 
@@ -729,5 +733,6 @@ footer{background:#030303b8;}
 
 <script>const artwork=new Image();artwork.onload=()=>document.documentElement.classList.add('art-ready');artwork.src='battle-worn.webp';</script>
 <script>const headings=new Image();headings.onload=()=>document.documentElement.classList.add('headings-ready');headings.src='battle-headings.webp';</script>
+<script>const cleanLogo=new Image();cleanLogo.onload=()=>{document.querySelector('header .brand-logo').src=cleanLogo.src;document.documentElement.classList.add('transparent-logo-ready');};cleanLogo.src='prophet11-transparent.webp';</script>
 </body>
 </html>
