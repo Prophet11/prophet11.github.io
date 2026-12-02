@@ -513,6 +513,31 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
  -webkit-text-stroke:1px #777;
 }
 
+
+/* PROPHET11 DARK INDUSTRIAL TYPOGRAPHY — archive and track titles */
+.archive-dark-title,.archive-dark-track-title{
+ font-family:Impact,"Arial Black",Rajdhani,sans-serif;
+ font-weight:900;text-transform:uppercase;letter-spacing:1.6px;
+ color:#d5d8da;
+ background:linear-gradient(180deg,#f8f8f8 0%,#9da2a6 15%,#f0f1f2 27%,#54595d 45%,#151719 50%,#aeb4b8 61%,#eceeef 75%,#555b60 89%,#dfe2e4 100%);
+ background-size:100% 180%;
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:.65px #777e83;
+ filter:drop-shadow(0 2px 0 #333) drop-shadow(0 4px 0 #090909) drop-shadow(0 7px 7px #000);
+ text-shadow:0 0 2px #fff;
+}
+.archive-dark-title{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;padding:0 12px 8px;border-bottom:2px solid #a00000;}
+.archive-dark-description{
+ font-family:Rajdhani,"Segoe UI",sans-serif;font-weight:700;
+ color:#b9b9b9!important;text-transform:uppercase;letter-spacing:1.5px;
+ text-shadow:0 2px 4px #000,0 0 7px #000;
+}
+.archive-dark-track-title{font-size:clamp(19px,2.4vw,27px);margin:0 0 8px;}
+@media(prefers-reduced-motion:no-preference){
+ .archive-dark-title{animation:archiveDarkSteel 8s ease-in-out infinite;}
+}
+@keyframes archiveDarkSteel{0%,100%{background-position:0 0}50%{background-position:0 100%}}
+
 </style>
 </head>
 
@@ -632,8 +657,8 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 
         </div>
 
-        <h3 class="track-archive-title" style="font-size:clamp(25px,4vw,38px);margin-top:45px;text-align:center;letter-spacing:2px">OFFICIAL TRACK ARCHIVE</h3>
-        <p style="text-align:center;margin-top:8px">Listen to the original PROPHET11 releases via SoundCloud.</p>
+        <h3 class="archive-dark-title" style="font-size:clamp(25px,4vw,38px);margin-top:45px;text-align:center">OFFICIAL TRACK ARCHIVE</h3>
+        <p class="archive-dark-description" style="text-align:center;margin-top:8px">Listen to the original PROPHET11 releases via SoundCloud.</p>
         <div id="track-library" class="track-library" aria-live="polite">
             <div class="track-loading">LOADING PROPHET11 TRACKS...</div>
         </div>
@@ -820,7 +845,7 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
   target.replaceChildren();
   tracks.forEach(track=>{
    const card=document.createElement('article');card.className='track-entry';
-   const title=document.createElement('h3');title.textContent=track.title||'UNTITLED TRACK';
+   const title=document.createElement('h3');title.className='archive-dark-track-title';title.textContent=track.title||'UNTITLED TRACK';
    const meta=document.createElement('div');meta.className='track-meta';
    meta.textContent=[track.artist||'PROPHET11',track.genre||'',track.releaseDate||''].filter(Boolean).join(' · ');
    const frame=document.createElement('iframe');
