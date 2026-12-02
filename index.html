@@ -475,6 +475,11 @@ footer{background:#030303b8;}
 /* V4.2 standalone transparent logo */
 header .logo{line-height:0;}
 header .brand-logo{width:min(100%,1200px);height:auto;filter:drop-shadow(0 5px 12px #0008);}
+/* V4.3 independent hero and navigation */
+.hero h2.standalone-hero{width:min(100%,600px);margin:auto;background:none;line-height:1.2;}
+.standalone-hero img{display:block;width:100%;height:auto;filter:drop-shadow(0 3px 6px #0008);}
+nav a.steel-nav{box-sizing:border-box;display:flex;align-items:center;justify-content:center;position:relative;width:clamp(64px,7.15vw,101px);height:44px;padding:4px;color:#eee;font-size:12px;font-weight:900;letter-spacing:0;text-shadow:1px 2px 2px #000;background:radial-gradient(circle at 5px 5px,#ddd 0 1px,#444 2px,transparent 3px),radial-gradient(circle at calc(100% - 5px) 5px,#ddd 0 1px,#444 2px,transparent 3px),linear-gradient(155deg,#777,#292929 28%,#4b3939 65%,#161616);border:2px solid #827676;border-bottom-color:#f33;border-radius:4px;box-shadow:inset 0 -3px 7px #f004,0 2px 5px #f006;}
+nav a.steel-nav:hover,nav a.steel-nav:focus-visible{filter:brightness(1.3);outline:1px solid #f55;}
 </style>
 </head>
 
@@ -502,8 +507,8 @@ header .brand-logo{width:min(100%,1200px);height:auto;filter:drop-shadow(0 5px 1
     <a href="#videos" class="artwork" style="--ratio:155/72;--size:1047.741935483871% 1344.4444444444446%;--pos:33.151803948264124% 41.964285714285715%"><span>VIDEOS</span></a>
     <a href="#live" class="artwork" style="--ratio:147/72;--size:1104.7619047619048% 1344.4444444444446%;--pos:44.27894380501016% 41.964285714285715%"><span>LIVE</span></a>
     <a href="#biography" class="artwork" style="--ratio:187/72;--size:868.4491978609625% 1344.4444444444446%;--pos:56.158663883089766% 41.964285714285715%"><span>BIOGRAPHY</span></a>
-    <a href="#gallery" class="artwork" style="--ratio:134/72;--size:1211.9402985074628% 1344.4444444444446%;--pos:67.11409395973155% 41.964285714285715%"><span>GALLERY</span></a>
-    <a href="#merch" class="artwork" style="--ratio:183/72;--size:887.4316939890709% 1344.4444444444446%;--pos:79.38931297709924% 41.964285714285715%"><span>MERCH</span></a>
+    <a href="#gallery" class="steel-nav"><span>GALLERY</span></a>
+    <a href="#merch" class="steel-nav"><span>MERCH</span></a>
     <a href="#contact" class="artwork" style="--ratio:163/72;--size:996.3190184049079% 1344.4444444444446%;--pos:91.51266255989049% 41.964285714285715%"><span>CONTACT</span></a>
 
 </nav>
@@ -516,7 +521,7 @@ header .brand-logo{width:min(100%,1200px);height:auto;filter:drop-shadow(0 5px 1
             WELCOME TO THE UNDERGROUND
         </p>
 
-        <h2 class="chrome artwork" style="--ratio:1300/174;--size:124.92307692307692% 556.3218390804598%;--pos:58.64197530864198% 68.63979848866498%"><span>ENTER THE DARKNESS</span></h2>
+        <h2 class="chrome standalone-hero"><img src="enter-darkness.png" alt="ENTER THE DARKNESS" onerror="this.replaceWith(document.createTextNode(this.alt))"></h2>
 
         <p>
             Heavy bass. Dark atmospheres.
