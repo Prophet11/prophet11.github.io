@@ -1,25 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t d">
-<title id="t">OFFICIAL TRACK ARCHIVE</title><desc id="d">Distressed metallic steel lettering in the PROPHET11 industrial style.</desc>
-<defs>
- <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#f8f8f8"/><stop offset=".13" stop-color="#85898d"/><stop offset=".24" stop-color="#f4f4f4"/><stop offset=".39" stop-color="#555b60"/><stop offset=".49" stop-color="#17191b"/><stop offset=".56" stop-color="#b9bec2"/><stop offset=".7" stop-color="#f5f6f7"/><stop offset=".84" stop-color="#555b60"/><stop offset="1" stop-color="#e8e8e8"/>
- </linearGradient>
- <filter id="rough" x="-5%" y="-20%" width="110%" height="150%">
-  <feTurbulence type="fractalNoise" baseFrequency=".035 .22" numOctaves="2" seed="17" result="noise"/>
-  <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="worn"/>
-  <feGaussianBlur in="worn" stdDeviation=".12" result="soft"/>
-  <feMerge><feMergeNode in="soft"/></feMerge>
- </filter>
- <filter id="shadow" x="-10%" y="-30%" width="120%" height="170%">
-  <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
-  <feOffset dy="6" result="off"/>
-  <feComponentTransfer><feFuncA type="linear" slope=".9"/></feComponentTransfer>
-  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
- </filter>
-</defs>
-<g filter="url(#shadow)">
- <text x="600" y="116" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="82" font-weight="900" letter-spacing="2" fill="#080808" stroke="#111" stroke-width="9" paint-order="stroke">OFFICIAL TRACK ARCHIVE</text>
- <text x="600" y="110" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="82" font-weight="900" letter-spacing="2" fill="url(#steel)" stroke="#d0d2d4" stroke-width="2.4" paint-order="stroke" filter="url(#rough)">OFFICIAL TRACK ARCHIVE</text>
- <text x="600" y="110" text-anchor="middle" font-family="Impact,'Arial Black',sans-serif" font-size="82" font-weight="900" letter-spacing="2" fill="none" stroke="#34383c" stroke-width=".8" opacity=".8">OFFICIAL TRACK ARCHIVE</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1640" height="120" viewBox="0 0 1640 120">
+<title>OFFICIAL TRACK ARCHIVE</title>
+<defs><clipPath id="fshape"><path d="M0 0H82V18H18V43H70V61H18V112H0Z"/></clipPath></defs>
+<svg x="0" y="0" width="80" height="112" viewBox="965 1090 88 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="84" y="0" width="80" height="112" viewBox="468 1090 82 105" preserveAspectRatio="none" clip-path="url(#fshape)"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="168" y="0" width="80" height="112" viewBox="468 1090 82 105" preserveAspectRatio="none" clip-path="url(#fshape)"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="252" y="0" width="42" height="112" viewBox="1140 1090 45 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="298" y="0" width="80" height="112" viewBox="710 1090 84 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="382" y="0" width="42" height="112" viewBox="1140 1090 45 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="428" y="0" width="80" height="112" viewBox="185 1090 88 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="512" y="0" width="72" height="112" viewBox="550 1090 75 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="622" y="0" width="80" height="112" viewBox="795 1090 84 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="706" y="0" width="80" height="112" viewBox="280 1090 85 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="790" y="0" width="80" height="112" viewBox="185 1090 88 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="874" y="0" width="80" height="112" viewBox="710 1090 84 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="958" y="0" width="80" height="112" viewBox="365 1090 90 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1076" y="0" width="80" height="112" viewBox="185 1090 88 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1160" y="0" width="80" height="112" viewBox="280 1090 85 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1244" y="0" width="80" height="112" viewBox="710 1090 84 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1328" y="0" width="82" height="112" viewBox="570 565 85 90" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1414" y="0" width="42" height="112" viewBox="1140 1090 45 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1460" y="0" width="92" height="112" viewBox="335 125 105 95" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
+<svg x="1556" y="0" width="80" height="112" viewBox="468 1090 82 105" preserveAspectRatio="none"><image href="battle-headings.webp" width="1248" height="1248"/></svg>
 </svg>
