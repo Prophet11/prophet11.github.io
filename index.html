@@ -492,6 +492,15 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 #intro-toggle{position:fixed;top:10px;right:10px;z-index:110;padding:9px 13px;color:#eee;font:bold 12px Arial,sans-serif;background:linear-gradient(#666,#191919 55%,#333);border:1px solid #999;border-bottom:2px solid #d00;border-radius:4px;cursor:pointer;box-shadow:0 2px 8px #0009;}
 #intro-toggle:focus-visible{outline:2px solid white;}
 #intro-toggle:disabled{opacity:.7;cursor:default;}
+
+/* PROPHET11 SOUNDCloud MUSIC LIBRARY */
+.track-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:32px}
+.track-entry{min-width:0;padding:18px;background:linear-gradient(145deg,#242424eF,#080808f2);border:1px solid #66504d;border-bottom:3px solid #b00000;box-shadow:0 8px 22px #0009}
+.track-entry h3{color:#eee;font-family:Impact,"Arial Black",sans-serif;font-size:23px;letter-spacing:1px;margin:0 0 8px;text-transform:uppercase}
+.track-meta{font-size:12px;color:#c5a5a5;letter-spacing:1px;margin-bottom:12px}
+.track-entry iframe{display:block;width:100%;height:166px;border:0;border-radius:4px}
+.track-empty,.track-loading{margin-top:22px;padding:18px;border:1px dashed #805050;color:#bbb;text-align:center}
+
 </style>
 </head>
 
@@ -609,6 +618,12 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
                 </p>
             </article>
 
+        </div>
+
+        <h3 class="chrome" style="font-size:clamp(25px,4vw,38px);margin-top:45px;text-align:center;letter-spacing:2px">OFFICIAL TRACK ARCHIVE</h3>
+        <p style="text-align:center;margin-top:8px">Listen to the original PROPHET11 releases via SoundCloud.</p>
+        <div id="track-library" class="track-library" aria-live="polite">
+            <div class="track-loading">LOADING PROPHET11 TRACKS...</div>
         </div>
 
     </section>
@@ -778,5 +793,34 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
  render();start();
 })();
 </script>
+
+<script>
+(async function loadProphet11Library(){
+ const target=document.getElementById('track-library');
+ if(!target)return;
+ try{
+  const response=await fetch('./tracks.json?v='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Track list could not be loaded');
+  const payload=await response.json();
+  const tracks=Array.isArray(payload.tracks)?payload.tracks:[];
+  tracks.sort((a,b)=>(b.releaseDate||'').localeCompare(a.releaseDate||''));
+  if(!tracks.length){target.innerHTML='<div class="track-empty">NO TRACKS PUBLISHED YET</div>';return;}
+  target.replaceChildren();
+  tracks.forEach(track=>{
+   const card=document.createElement('article');card.className='track-entry';
+   const title=document.createElement('h3');title.textContent=track.title||'UNTITLED TRACK';
+   const meta=document.createElement('div');meta.className='track-meta';
+   meta.textContent=[track.artist||'PROPHET11',track.genre||'',track.releaseDate||''].filter(Boolean).join(' · ');
+   const frame=document.createElement('iframe');
+   frame.title='SoundCloud player: '+(track.title||'PROPHET11 track');
+   frame.allow='autoplay';
+   frame.loading='lazy';
+   frame.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(track.soundcloudUrl)+'&color=%23d00000&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=true';
+   card.append(title,meta,frame);target.append(card);
+  });
+ }catch(error){target.innerHTML='<div class="track-empty">MUSIC LIBRARY TEMPORARILY UNAVAILABLE</div>';console.error(error);}
+})();
+</script>
+
 </body>
 </html>
