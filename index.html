@@ -502,27 +502,6 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 .track-empty,.track-loading{margin-top:22px;padding:18px;border:1px dashed #805050;color:#bbb;text-align:center}
 
 
-/* V4.8 MATCH THE PROPHET11 BRUSHED-STEEL HEADINGS */
-.track-archive-title{
- font-family:Impact,"Arial Black",sans-serif;
- font-weight:900;
- text-transform:uppercase;
- letter-spacing:2px;
- line-height:1.15;
- color:#d8dadd;
- background:linear-gradient(180deg,#fff 0%,#8d9297 13%,#f4f5f6 24%,#555b60 39%,#17191b 48%,#aeb4b9 55%,#f8f8f8 68%,#62686d 82%,#e6e8e9 100%);
- background-size:100% 180%;
- -webkit-background-clip:text;
- background-clip:text;
- -webkit-text-fill-color:transparent;
- -webkit-text-stroke:1px #8c9297;
- filter:drop-shadow(0 2px 0 #333) drop-shadow(0 4px 0 #111) drop-shadow(0 7px 8px #000);
- text-shadow:0 0 1px #fff;
- animation:archiveSteel 7s ease-in-out infinite;
-}
-@keyframes archiveSteel{0%,100%{background-position:0 0}50%{background-position:0 100%}}
-@media(prefers-reduced-motion:reduce){.track-archive-title{animation:none}}
-
 </style>
 </head>
 
@@ -642,7 +621,7 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 
         </div>
 
-        <h3 class="track-archive-title" style="font-size:clamp(25px,4vw,38px);margin-top:45px;text-align:center">OFFICIAL TRACK ARCHIVE</h3>
+        <img class="track-archive-title-art" src="official-track-archive.svg" alt="OFFICIAL TRACK ARCHIVE" width="1200" height="170" style="display:block;width:min(100%,760px);height:auto;margin:45px auto 0;">
         <p style="text-align:center;margin-top:8px">Listen to the original PROPHET11 releases via SoundCloud.</p>
         <div id="track-library" class="track-library" aria-live="polite">
             <div class="track-loading">LOADING PROPHET11 TRACKS...</div>
