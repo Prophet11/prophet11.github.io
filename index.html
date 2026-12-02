@@ -482,10 +482,19 @@ nav a.steel-nav{box-sizing:border-box;display:flex;align-items:center;justify-co
 nav a.steel-nav:hover,nav a.steel-nav:focus-visible{filter:brightness(1.3);outline:1px solid #f55;}
 /* V4.5 remove dark matte from remaining heading artwork */
 .headings-ready .battle-heading{filter:url(#heading-transparency);animation:none;background-color:transparent;box-shadow:none;}
+
+/* V4.6 CINEMATIC EDITION */
+.city-motion{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;pointer-events:none;opacity:0;}
+.city-motion.is-playing{opacity:1;}
+body::after{animation:none;background:linear-gradient(#0003,#0005);}
+@media(prefers-reduced-motion:reduce){.city-motion{display:none;}}
 </style>
 </head>
 
 <body>
+<video class="city-motion" muted loop playsinline preload="none" aria-hidden="true"></video>
+<script>(()=>{const v=document.querySelector('.city-motion');const mq=matchMedia('(prefers-reduced-motion: reduce)');function sync(){if(mq.matches){v.pause();v.classList.remove('is-playing');}else{if(!v.getAttribute('src'))v.src='dead-city-motion.mp4';v.muted=true;v.play().catch(()=>v.classList.remove('is-playing'));}}v.addEventListener('playing',()=>v.classList.add('is-playing'));v.addEventListener('error',()=>v.classList.remove('is-playing'));mq.addEventListener('change',sync);sync();})();</script>
+
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="heading-transparency" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.8 1.4 1.4 0 -0.22" result="mask"/><feComposite in="SourceGraphic" in2="mask" operator="in"/></filter></defs></svg>
 
 <header id="home">
