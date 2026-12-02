@@ -502,6 +502,17 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 .track-empty,.track-loading{margin-top:22px;padding:18px;border:1px dashed #805050;color:#bbb;text-align:center}
 
 
+
+/* TEMPORARY VISIBILITY RESTORE: archive title */
+.track-archive-title{
+ font-family:Impact,"Arial Black",sans-serif;
+ font-weight:900;text-transform:uppercase;letter-spacing:2px;line-height:1.15;
+ color:#e4e6e8;text-shadow:
+ -1px -1px 0 #fff,1px -1px 0 #777,-1px 1px 0 #777,1px 1px 0 #222,
+ 0 3px 0 #555,0 6px 5px #000,0 0 12px #aaa;
+ -webkit-text-stroke:1px #777;
+}
+
 </style>
 </head>
 
@@ -621,7 +632,7 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 
         </div>
 
-        <img class="track-archive-title-art" src="official-track-archive.svg" alt="OFFICIAL TRACK ARCHIVE" width="1200" height="170" style="display:block;width:min(100%,760px);height:auto;margin:45px auto 0;">
+        <h3 class="track-archive-title" style="font-size:clamp(25px,4vw,38px);margin-top:45px;text-align:center;letter-spacing:2px">OFFICIAL TRACK ARCHIVE</h3>
         <p style="text-align:center;margin-top:8px">Listen to the original PROPHET11 releases via SoundCloud.</p>
         <div id="track-library" class="track-library" aria-live="polite">
             <div class="track-loading">LOADING PROPHET11 TRACKS...</div>
