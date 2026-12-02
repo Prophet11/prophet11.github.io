@@ -472,6 +472,9 @@ footer{background:#030303b8;}
 /* V4.2 standalone transparent logo, activated only after image loads */
 .transparent-logo-ready header .logo.artwork{background:none;aspect-ratio:auto;overflow:visible;width:min(100%,1200px);}
 .transparent-logo-ready header .logo.artwork>.brand-logo{position:static;width:100%;height:auto;clip-path:none;overflow:visible;filter:drop-shadow(0 5px 12px #0008);}
+/* V4.2 standalone transparent logo */
+header .logo{line-height:0;}
+header .brand-logo{width:min(100%,1200px);height:auto;filter:drop-shadow(0 5px 12px #0008);}
 </style>
 </head>
 
@@ -479,7 +482,7 @@ footer{background:#030303b8;}
 
 <header id="home">
 
-    <h1 class="logo artwork" style="--ratio:1230/274;--size:132.03252032520325% 353.2846715328467%;--pos:48.223350253807105% 0%"><img class="brand-logo" src="prophet11-logo.png" alt="PROPHET11" fetchpriority="high"></h1>
+    <h1 class="logo"><img class="brand-logo" src="prophet11-transparent.png" alt="PROPHET11" fetchpriority="high" onerror="this.onerror=null;this.src='prophet11-logo.png'"></h1>
 
     <p class="subtitle">
         Drum & Bass &bull; Dark Jungle &bull;
