@@ -582,6 +582,22 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 }
 #pinterest-feed > span,#pinterest-feed > div{border:1px solid #392424 !important;}
 #pinterest-feed [class*="embed_footer"] a{background-color:#181818 !important;}
+
+/* Merchandise preview */
+.merch-intro{margin:24px 0;padding:32px 16px;text-align:center;background:linear-gradient(90deg,#050505e8,#250707b5,#050505e8),url('dead-city.webp') center/cover;border:1px solid #5b4a47;border-top:1px solid #a00000;}
+.merch-intro h3{font-size:clamp(25px,4vw,38px);margin:10px 0;}
+.merch-intro .merch-status{color:#d88;letter-spacing:3px;font-size:13px;}
+.merch-intro .merch-small{font-size:14px;}
+.merch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;}
+.merch-card{min-width:0;background:#080808c9;border:1px solid #554747;border-top:1px solid #a00000;padding:16px;display:flex;flex-direction:column;gap:12px;}
+.merch-placeholder{aspect-ratio:4/3;background:radial-gradient(ellipse,#292222,#090909 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;border:1px solid #302727;padding:12px;}
+.merch-placeholder img{width:90%;height:auto;object-fit:contain;max-height:65%;}
+.merch-placeholder span,.merch-unavailable{font-size:12px;letter-spacing:2px;color:#bbaaaa;text-align:center;}
+.merch-card h3{font-size:23px;}
+.merch-card details{border-top:1px solid #433333;padding-top:10px;}
+.merch-card summary{cursor:pointer;font-size:14px;letter-spacing:1px;}
+.merch-card details p{font-size:14px;margin-top:8px;}
+.merch-unavailable{display:block;margin-top:auto;border:1px solid #563232;padding:10px;background:#201616;}
 </style>
 </head>
 
@@ -882,14 +898,21 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 
         <h2 class="chrome battle-heading" style="--ratio:840/103;--size:149.28571428571428% 1217.47572815534%;--pos:50.72463768115942% 48.65334491746307%;--width:420px"><span>MERCHANDISE</span></h2>
 
-        <p>
-            Future official PROPHET11 merchandise
-            and exclusive designs.
-        </p>
-
-        <br>
-
-        <p>COMING SOON</p>
+        <p>Official PROPHET11 streetwear and exclusive artwork collections.</p>
+        <div class="merch-intro">
+          <p class="merch-status">COLLECTION IN DEVELOPMENT</p>
+          <h3 class="chrome">PROPHET11 OFFICIAL MERCH</h3>
+          <p>Dark industrial aesthetics. Original designs. Made to order.</p>
+          <p class="merch-small">Store preview — products are not yet available for purchase.</p>
+        </div>
+        <div class="merch-grid">
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">HOODIES</h3><p>Premium streetwear</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">T-SHIRTS</h3><p>Underground apparel</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">SWEATSHIRTS</h3><p>Industrial collection</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">CAPS</h3><p>Headwear</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">COFFEE MUGS</h3><p>Everyday essentials</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+          <article class="merch-card"><div class="merch-placeholder"><img src="prophet11-logo.png" alt="" loading="lazy"><span>DESIGN PREVIEW COMING SOON</span></div><h3 class="chrome">GAMING MOUSEPADS</h3><p>Desktop artwork</p><details><summary>PRODUCT DETAILS</summary><p>Product photography, material, sizes and pricing will be added after the production partner and specific product are confirmed.</p></details><span class="merch-unavailable">COMING SOON</span></article>
+        </div>
 
     </section>
 
