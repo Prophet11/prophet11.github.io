@@ -554,6 +554,16 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 .headings-ready .minimal-metal{position:relative;margin:0 auto 15px;filter:none;width:100%;}
 .headings-ready .minimal-metal>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
 .headings-ready .minimal-metal-art{display:block;width:100%;height:auto;filter:url(#heading-transparency);}
+
+/* Pinterest gallery */
+.pinterest-gallery{margin-top:25px;border:1px solid #5b4a47;border-top:1px solid #a00000;background:#080808b5;text-align:center;}
+.pinterest-gallery-intro{padding:40px 16px;background:linear-gradient(90deg,#050505d9,#160505a8,#050505d9),url('dead-city.webp') center 45%/cover;}
+.pinterest-gallery-intro h3{font-size:clamp(24px,4vw,38px);margin:12px 0;}
+.pinterest-gallery .pinterest-eyebrow{color:#d5aaaa;letter-spacing:3px;font-size:13px;}
+.pinterest-gallery .red-button{white-space:normal;max-width:100%;margin:18px 0 0;cursor:pointer;}
+.pinterest-preview{padding:24px 12px;}
+.pinterest-note{font-size:13px;margin:10px 0;}
+#pinterest-feed{max-width:100%;overflow:auto;margin-top:16px;}
 </style>
 </head>
 
@@ -810,10 +820,39 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
             Official artwork, single covers,
             album covers and visual creations.
         </p>
+        <div class="pinterest-gallery">
+            <div class="pinterest-gallery-intro">
+                <p class="pinterest-eyebrow">PROPHET11 / VISUAL WORLDS</p>
+                <h3 class="chrome">OFFICIAL PINTEREST GALLERY</h3>
+                <p>Explore original artwork, music covers, digital art and collections.</p>
+                <a class="red-button" href="https://de.pinterest.com/Prophet1122/" target="_blank" rel="noopener noreferrer">EXPLORE ALL PINTEREST BOARDS</a>
+            </div>
+            <div class="pinterest-preview" id="pinterest-preview">
+                <p>Discover the latest Pins from PROPHET11.</p>
+                <button class="red-button" type="button" id="load-pinterest">LOAD PINTEREST PREVIEW</button>
+                <p class="pinterest-note">Loading the preview connects your browser to Pinterest.</p>
+                <div id="pinterest-feed"></div>
+            </div>
+        </div>
+        <script>
+        document.getElementById('load-pinterest').addEventListener('click', function () {
+            const feed = document.getElementById('pinterest-feed');
+            const widget = document.createElement('a');
+            widget.href = 'https://www.pinterest.com/Prophet1122/';
+            widget.setAttribute('data-pin-do', 'embedUser');
+            widget.setAttribute('data-pin-scale-height', '500');
+            widget.setAttribute('data-pin-scale-width', '120');
+            widget.textContent = 'View PROPHET11 on Pinterest';
+            feed.appendChild(widget);
+            const script = document.createElement('script');
+            script.src = 'https://assets.pinterest.com/js/pinit.js';
+            script.async = true;
+            script.onerror = () => { feed.textContent = 'Preview unavailable. Please use the Pinterest link above.'; };
+            document.body.appendChild(script);
+            this.hidden = true;
+        });
+        </script>
 
-        <br>
-
-        <p>COMING SOON</p>
 
     </section>
 
