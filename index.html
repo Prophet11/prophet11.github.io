@@ -563,7 +563,25 @@ body::after{animation:none;background:linear-gradient(#0003,#0005);}
 .pinterest-gallery .red-button{white-space:normal;max-width:100%;margin:18px 0 0;cursor:pointer;}
 .pinterest-preview{padding:24px 12px;}
 .pinterest-note{font-size:13px;margin:10px 0;}
-#pinterest-feed{max-width:100%;overflow:auto;margin-top:16px;}
+#pinterest-feed{max-width:100%;overflow:auto;margin-top:16px;color-scheme:dark;background:transparent;}
+/* Dark frame for Pinterest's generated profile widget; image colors remain untouched. */
+#pinterest-feed > span,
+#pinterest-feed > div,
+#pinterest-feed span[class*="_embed_"],
+#pinterest-feed span[class*="_embed_"] span,
+#pinterest-feed span[class*="_embed_"] a,
+#pinterest-feed [class*="embed_grid"],
+#pinterest-feed [class*="embed_container"],
+#pinterest-feed [class*="embed_header"],
+#pinterest-feed [class*="embed_footer"]{
+    background-color:#050505 !important;
+    color:#dedede !important;
+    border-color:#252525 !important;
+    box-shadow:none !important;
+    scrollbar-color:#555 #050505;
+}
+#pinterest-feed > span,#pinterest-feed > div{border:1px solid #392424 !important;}
+#pinterest-feed [class*="embed_footer"] a{background-color:#181818 !important;}
 </style>
 </head>
 
